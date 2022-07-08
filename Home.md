@@ -9,4 +9,6 @@
 
 ![A bullet](https://github.com/Heera99/User-assistance-Heera-sample-documentation/blob/main/bullet.jpg)
 
-Contact for more queries [heeragutsygirl1999@gmail.com](mailto:heeragutsygirl1999@gmail.com)
+ [heeragutsygirl1999@gmail.com](mailto:heeragutsygirl1999@gmail.com)
+
+ [heeragutsygirl1999@gmail.com](heeragutsygirl1999@gmail.com)
