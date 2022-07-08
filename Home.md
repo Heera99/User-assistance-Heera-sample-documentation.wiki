@@ -5,4 +5,4 @@
 |---|---|---|---|---|
 | tab|tab2 | tab3  |tab4   |tab5   |
 |   |   |   |   |   |
-|   |   |   |   |   |
+|   |   |   |   |   |![a bullet](https://github.com/Heera99/User-assistance-Heera-sample-documentation/blob/main/bullet.jpg)
